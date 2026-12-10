@@ -2,5 +2,9 @@
 line-length = 120
 target-version = "py39"
 
+[tool.ruff.lint]
+# Arquivos enviados pela interface web do GitHub não mantêm o bit de execução.
+ignore = ["EXE001"]
+
 [tool.pytest.ini_options]
 pythonpath = ["."]
