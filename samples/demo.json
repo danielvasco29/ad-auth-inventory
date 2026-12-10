@@ -1,0 +1,72 @@
+{
+  "ntlm": [
+    {
+      "winlogbeat_winlog_event_data_TargetUserName": "svc-impressao",
+      "winlogbeat_winlog_event_data_LmPackageName": "NTLM V2",
+      "winlogbeat_winlog_event_data_WorkstationName": "SRV-PRINT01",
+      "winlogbeat_winlog_event_data_IpAddress": "192.0.2.15",
+      "count": 48211
+    },
+    {
+      "winlogbeat_winlog_event_data_TargetUserName": "svc-scanner",
+      "winlogbeat_winlog_event_data_LmPackageName": "NTLM V1",
+      "winlogbeat_winlog_event_data_WorkstationName": "MFP-ANDAR3",
+      "winlogbeat_winlog_event_data_IpAddress": "192.0.2.88",
+      "count": 9310
+    },
+    {
+      "winlogbeat_winlog_event_data_TargetUserName": "maria.souza",
+      "winlogbeat_winlog_event_data_LmPackageName": "NTLM V2",
+      "winlogbeat_winlog_event_data_WorkstationName": "WS-0142",
+      "winlogbeat_winlog_event_data_IpAddress": "192.0.2.142",
+      "count": 1204
+    },
+    {
+      "winlogbeat_winlog_event_data_TargetUserName": "svc-backup",
+      "winlogbeat_winlog_event_data_LmPackageName": "NTLM V2",
+      "winlogbeat_winlog_event_data_WorkstationName": "SRV-BKP02",
+      "winlogbeat_winlog_event_data_IpAddress": "192.0.2.40",
+      "count": 880
+    },
+    {
+      "winlogbeat_winlog_event_data_TargetUserName": "joao.lima",
+      "winlogbeat_winlog_event_data_LmPackageName": "NTLM V2",
+      "winlogbeat_winlog_event_data_WorkstationName": "-",
+      "winlogbeat_winlog_event_data_IpAddress": "198.51.100.9",
+      "count": 312
+    },
+    {
+      "winlogbeat_winlog_event_data_TargetUserName": "svc-legado",
+      "winlogbeat_winlog_event_data_LmPackageName": "NTLM V1",
+      "winlogbeat_winlog_event_data_WorkstationName": "SRV-APP07",
+      "winlogbeat_winlog_event_data_IpAddress": "192.0.2.77",
+      "count": 145
+    }
+  ],
+  "ldap": [
+    {
+      "ldap_bind_account": "svc-sistema-legado",
+      "ldap_client_ip": "192.0.2.71",
+      "ldap_bind_type": "1",
+      "count": 5120
+    },
+    {
+      "ldap_bind_account": "svc-intranet",
+      "ldap_client_ip": "192.0.2.54",
+      "ldap_bind_type": "0",
+      "count": 2210
+    },
+    {
+      "ldap_bind_account": "svc-telefonia",
+      "ldap_client_ip": "192.0.2.93",
+      "ldap_bind_type": "1",
+      "count": 640
+    },
+    {
+      "ldap_bind_account": "ANONYMOUS",
+      "ldap_client_ip": "192.0.2.120",
+      "ldap_bind_type": "0",
+      "count": 37
+    }
+  ]
+}

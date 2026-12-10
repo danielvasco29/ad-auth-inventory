@@ -1,0 +1,15 @@
+// Evento 2889 (Directory Service): cliente fez bind LDAP sem assinatura ou em texto claro.
+// param1 = IP:porta do cliente | param2 = conta usada no bind | param3 = tipo (0 = SASL sem assinatura, 1 = simple bind)
+// Pré-requisito nos DCs (diagnóstico, gera volume): 
+//   HKLM\SYSTEM\CurrentControlSet\Services\NTDS\Diagnostics  "16 LDAP Interface Events" = 2 (DWORD)
+rule "AD 2889 - bind LDAP inseguro"
+when
+  has_field("winlogbeat_winlog_event_id") &&
+  to_long($message.winlogbeat_winlog_event_id) == 2889
+then
+  let origem = to_string($message.winlogbeat_winlog_event_data_param1);
+  let m = regex("^\\[?([^\\]]+?)\\]?:\\d+$", origem);
+  set_field("ldap_client_ip", to_string(m["0"], origem));
+  set_field("ldap_bind_account", to_string($message.winlogbeat_winlog_event_data_param2));
+  set_field("ldap_bind_type", to_string($message.winlogbeat_winlog_event_data_param3));
+end
